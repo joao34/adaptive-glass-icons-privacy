@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+:root { --bg:#07080c; --panel:rgba(18,21,30,.82); --line:rgba(185,199,255,.16); --text:#f5f7ff; --muted:#aab0c2; --accent:#a991ff; --accent-2:#58d9ff; }
+* { box-sizing:border-box; }
+html { color-scheme:dark; }
+body { margin:0; background:radial-gradient(circle at 12% 8%,rgba(108,73,255,.2),transparent 30rem),radial-gradient(circle at 88% 18%,rgba(52,200,255,.13),transparent 27rem),var(--bg); color:var(--text); font-family:var(--font-geist-sans),Arial,sans-serif; min-height:100vh; }
+main { width:min(100% - 32px,860px); margin:0 auto; padding:72px 0 32px; }
+.hero { padding:0 4px 40px; }
+.brand,.eyebrow { color:var(--accent); font-family:var(--font-geist-mono),monospace; font-size:.75rem; font-weight:700; letter-spacing:.2em; margin:0 0 18px; }
+.brand { color:var(--accent-2); }
+h1 { font-size:clamp(2.5rem,8vw,4.8rem); letter-spacing:-.055em; line-height:.98; margin:0; max-width:720px; }
+.lead { color:#d6daea; font-size:clamp(1.1rem,2.6vw,1.35rem); line-height:1.55; margin:28px 0 0; max-width:700px; }
+.updated { color:var(--muted); font-size:.88rem; margin:18px 0 0; }
+article { backdrop-filter:blur(24px); background:linear-gradient(145deg,rgba(24,27,38,.9),rgba(12,14,21,.76)); border:1px solid var(--line); border-radius:28px; box-shadow:0 28px 90px rgba(0,0,0,.38); overflow:hidden; padding:12px 44px 36px; }
+section { border-bottom:1px solid var(--line); padding:30px 0; }
+section:last-child { border-bottom:0; }
+h2 { font-size:1.18rem; letter-spacing:-.015em; margin:0 0 12px; }
+p { color:var(--muted); line-height:1.72; margin:0; }
+p + p { margin-top:14px; }
+a { color:#d9d1ff; text-decoration-color:rgba(217,209,255,.45); text-underline-offset:4px; }
+a:hover { color:#fff; }
+.divider { height:1px; background:linear-gradient(90deg,transparent,var(--accent),var(--accent-2),transparent); margin-top:20px; }
+.english { padding-bottom:8px; }
+.english .eyebrow { margin-bottom:12px; }
+footer { color:#73798b; font-size:.8rem; padding:26px 4px 0; text-align:center; }
+@media (max-width:620px) { main { width:min(100% - 22px,860px); padding-top:44px; } article { border-radius:22px; padding:4px 22px 26px; } section { padding:25px 0; } }
+@media (prefers-reduced-motion:reduce) { * { scroll-behavior:auto !important; } }
